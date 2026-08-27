@@ -1,0 +1,381 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg,#e0a9ee);
+    min-height: 100vh;
+}
+
+.container {
+    align-items: center;
+    width: 100%;
+    height: 100%;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+header h1 {
+    font-size: 45px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+}
+
+.banana {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.banana img {
+    width: 100px;
+    height: 60px;
+    max-width: 100%;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.banana p {
+    font-size: 22px;
+    text-align: center;
+}
+
+.cards {
+    width: 90%;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 3%;
+}
+
+.card {
+    width: 100%;
+    min-height: 180px;
+    background: rgb(255, 252, 252);
+    border-radius: 25px;
+    padding: 25px;
+    text-align: center;
+}
+
+nav{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+nav a{
+    text-decoration:none;
+    color:#fff;
+    background:#c73fe8;
+    padding:12px 22px;
+    border-radius:30px;
+    transition:.3s;
+    font-size:18px;
+}
+
+
+.card-link {
+    text-decoration: none;
+}
+
+.voltar {
+    position: absolute;
+    left: 30px;
+    top: 30px;
+    color: black;
+    font-size: 25px;
+}
+
+.titulo-chat {
+    color: hsl(302, 42%, 34%);
+    font-size: 50px;
+    margin-bottom: 10px;
+}
+
+.titulo-desabafa {
+    color: #f94aff;
+    margin-bottom: 20px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.icone-chat img {
+    width: 100px;
+    margin: 15px 0;
+}
+
+h2 {
+    font-size: 22px;
+    margin-top: 10px;
+    color: #ff3de5;
+}
+
+.subtitulo {
+    color: #000000;
+    margin: 15px 0 25px;
+}
+
+.opcoes {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.opcao {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 12px;
+    background: rgb(255, 148, 223);
+    display: flex;
+    justify-content: space-between;
+    cursor: pointer;
+}
+
+.seguro {
+    color: #000000;
+    font-size: 15px;
+}
+
+.chat {
+    width: 700px;
+    margin: 30px auto;
+    background: #f4ccff;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+.topo p {
+    margin-top: 5px;
+    color: rgb(0, 153, 0);
+}
+
+.aviso {
+    background: #f0c3ff;
+    padding: 10px;
+    text-align: center;
+    border-radius: 10px;
+    margin: 20px 0;
+}
+
+.mensagem {
+    width: 300px;
+    padding: 15px;
+    background: white;
+    border: 1px solid #ffffff;
+    border-radius: 12px;
+    margin: 15px 0;
+}
+
+.direita {
+    width: 40%;
+}
+
+.esquerda {
+    width: 50%;
+}
+
+.campo {
+    display: flex;
+    align-items: center;
+    border: 2px solid black;
+    border-radius: 10px;
+    margin-bottom: 40px;
+    padding: 15px;
+}
+
+.campo i {
+    margin-right: 10px;
+    font-size: 20px;
+}
+
+.campo input {
+    width: 100%;
+    border: none;
+    outline: none;
+    font-size: 18px;
+    background: transparent;
+}
+
+.pagina {
+    width: 900px;
+    background: linear-gradient(#fff8ff, #f5d9ff);
+    padding: 40px;
+    border-radius: 15px;
+    position: relative;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, .15);
+}
+
+h1 {
+    text-align: center;
+    color: #d048dd;
+    font-size: 45px;
+    font-weight: normal;
+}
+
+p {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 22px;
+}
+
+.conteudo {
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+textarea {
+    width: 100%;
+    height: 18%;
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 15px;
+    resize: none;
+    font-size: 18px;
+}
+
+.enviar {
+    margin-top: 25px;
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 12px;
+    background: #b95cff;
+    color: white;
+    font-size: 35px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.enviar:hover {
+    background: #983ef7;
+}
+
+.ligar {
+    display: block;
+    width: 300px;
+    margin: 50px auto 0;
+    text-align: center;
+    text-decoration: none;
+    background: #b63b2c;
+    color: white;
+    padding: 18px;
+    border-radius: 10px;
+    font-size: 35px;
+}
+
+.img {
+    height: 20px;
+    width: 30%;
+    border: #000000;
+}
+
+@media screen and (max-width:768px){
+    .container{
+        width:100%;
+        height:100%;
+        display:flex;
+        flex-direction:column;
+        align-items:center;
+        justify-content:center;
+        text-align:center;
+    }
+
+    .cards {
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+        height: 100%;
+    }
+
+
+    header{
+        margin-top:50px;
+    }
+    header h1{
+        font-size:30px;
+    }
+    nav{
+        display:flex;
+        justify-content:center;
+        flex-wrap:wrap;
+        gap:10px;
+    }
+  
+}
+
+@media screem and (max-width:480px){
+    .container{
+        width:100%;
+        height:100%;
+        display:flex;
+        flex-direction:column;
+        align-items:center;
+        justify-content:center;
+        text-align:center;
+    }
+    card{
+        width:100%;
+        min-height:100px;
+        background:saddlebrown
+    }
+}
+
+  @media screen and (max-width:320px){
+      .container{
+          width:100%;
+          height:100%;
+          display:flex;
+          flex-direction:column;
+          align-items:center;
+          justify-content:center;
+          text-align:center;
+      }
+      card{
+          width:100%;
+          min-height:100px;
+          background:saddlebrown
+      }
+      h1{
+          font-size:20px;
+      }
+      nav{
+
+      }
+    }
+
+ @media screen and (max-width:766px){
+    .container{
+        width:100%;
+        height:100%;
+        
+    }
+    
+    card{
+          width:100%;
+          min-height:100px;
+          background:rgb(224, 222, 220)
+      }
+      h1{
+          font-size:30px;
+      }
+
+    }   
